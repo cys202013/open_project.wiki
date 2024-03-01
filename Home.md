@@ -1,1 +1,1 @@
-Welcome to the open_project wiki!
+Welcome to the www.baidu.com!
